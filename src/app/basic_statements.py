@@ -1,0 +1,6 @@
+'''
+    Int
+    float
+    Str
+    Bool
+'''
